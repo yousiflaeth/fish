@@ -1,0 +1,197 @@
+.start {
+    border: 3px solid green;
+    width: 350px;
+    height: 111px;
+    background-color: aqua;
+    text-align: center;
+    
+    position: relative; 
+    left: 500px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.one {
+  text-align: right;
+  font-size: 30px;  
+  display: flex;
+  justify-content: end;
+  text-align: right;
+  width: 300px;
+  border: 4px solid yellow;
+  padding: 40px;
+  position: relative;
+  left: 950px;
+  background-color: burlywood;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.on {
+  position: relative;
+  left: -20px;
+  bottom: -20px;
+  font-size: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.ven {
+  position: relative;
+  bottom: 60px;
+  left: 130px;
+  width: 30px;
+}
+
+
+
+.tow {
+  font-size: 30px;  
+  display: flex;
+  justify-content: end;
+  text-align: left;
+  width: 300px;
+  border: 4px solid yellow;
+  padding: 40px;
+  position: relative;
+  bottom: 777px;
+  left: 50px;
+  background-color: burlywood;
+}
+
+
+.si {
+  position: relative;
+   bottom: -20px;
+   width: 500px;
+   right: -20px;
+  font-size: 40px
+}
+
+
+
+.ki {
+ position: relative;
+  bottom: 60px;
+  left: 111px;
+  width: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.ti {
+     width: "300px";
+     height: "200px";
+     border-radius: 50%;
+     border: 4px solid yellow;
+     position: relative;
+     bottom: 5px;
+     left: 66px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.mi {
+     width: "300px";
+     height: "200px";
+     border-radius: 50%;
+     border: 4px solid yellow;
+     position: relative;
+     bottom: 5px;
+     left: 1090px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.text {
+    position: relative;
+    bottom: -3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
